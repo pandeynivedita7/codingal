@@ -1,0 +1,31 @@
+
+public int moreHistoryThanMathAbsences()
+{
+    int count = 0;
+
+    for (int i = 0; i < historyList.size(); i++)
+    {
+        CourseRecord historyStudent = historyList.get(i);
+
+        for (int j = 0; j < mathList.size(); j++)
+        {
+            CourseRecord mathStudent = mathList.get(j);
+
+            // Check whether both records belong to the same student
+            if (historyStudent.getStudentID().equals(
+                    mathStudent.getStudentID()))
+            {
+                // Compare the number of absences
+                if (historyStudent.getAbsences() >
+                    mathStudent.getAbsences())
+                {
+                    count++;
+                }
+
+                break;
+            }
+        }
+    }
+
+    return count;
+}

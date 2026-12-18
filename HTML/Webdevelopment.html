@@ -1,0 +1,90 @@
+<html lang="en">
+<head>
+  <title>Web Development Hands-on Demo</title>
+  <style>
+    /* CSS: presentation */
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background: #eef3f8;
+      color: #203047;
+      display: grid;
+      min-height: 100vh;
+      place-items: center;
+      padding: 24px;
+    }
+
+    .card {
+      width: min(100%, 520px);
+      padding: 28px;
+      background: white;
+      border-radius: 14px;
+      box-shadow: 0 8px 24px #18365720;
+      text-align: center;
+    }
+
+    h1 { color: #174a7e; }
+    p { line-height: 1.6; color: #526174; }
+
+    input {
+      width: 100%;
+      box-sizing: border-box;
+      padding: 12px;
+      margin: 8px 0 14px;
+      border: 1px solid #bac7d6;
+      border-radius: 7px;
+      font: inherit;
+    }
+
+    button {
+      padding: 12px 18px;
+      border: 0;
+      border-radius: 7px;
+      background: #087f8c;
+      color: white;
+      font: inherit;
+      font-weight: bold;
+      cursor: pointer;
+    }
+
+    button:hover { background: #06636d; }
+    button:focus-visible, input:focus-visible {
+      outline: 3px solid #e6a23c;
+      outline-offset: 2px;
+    }
+
+    #message { color: #176b45; font-weight: bold; }
+  </style>
+</head>
+<body>
+  <main class="card">
+    <h1>Web Development Lab</h1>
+    <p>Enter your name and click the button to see HTML, CSS and JavaScript working together.</p>
+
+    <label for="studentName">Your name</label>
+    <input id="studentName" type="text" placeholder="Enter your name" maxlength="40">
+
+    <button id="welcomeButton" type="button">Show Welcome Message</button>
+    <p id="message" >Your message will appear here.</p>
+  </main>
+
+  <script>
+    // JavaScript: behavior
+    const nameInput = document.getElementById("studentName");
+    const welcomeButton = document.getElementById("welcomeButton");
+    const message = document.getElementById("message");
+
+    welcomeButton.addEventListener("click", function () {
+      const name = nameInput.value.trim();
+
+      if (name === "") {
+        message.textContent = "Please enter your name first.";
+        nameInput.focus();
+        return;
+      }
+
+      message.textContent = `Welcome, ${name}! You have created an interactive web page.`;
+    });
+  </script>
+</body>
+</html>

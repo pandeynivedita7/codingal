@@ -1,0 +1,467 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+    <title>JavaScript String-1 Programs</title>
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background: #f1f5f9;
+            padding: 25px;
+        }
+
+        .container {
+            max-width: 650px;
+            margin: auto;
+            background: white;
+            padding: 25px;
+            border-radius: 12px;
+            box-shadow: 0 4px 12px #0002;
+        }
+
+        h1 {
+            color: #1e40af;
+            text-align: center;
+        }
+
+        label {
+            display: block;
+            margin-top: 15px;
+            font-weight: bold;
+        }
+
+        input, select, button {
+            width: 100%;
+            padding: 12px;
+            margin-top: 8px;
+            box-sizing: border-box;
+            font-size: 16px;
+        }
+
+        button {
+            background: #2563eb;
+            color: white;
+            border: none;
+            border-radius: 6px;
+            cursor: pointer;
+        }
+
+        button:hover {
+            background: #1d4ed8;
+        }
+
+        #output {
+            margin-top: 20px;
+            padding: 15px;
+            background: #dcfce7;
+            border-radius: 6px;
+            min-height: 25px;
+            overflow-wrap: anywhere;
+        }
+    </style>
+</head>
+
+<body>
+
+<div class="container">
+    <h1>JavaScript String-1</h1>
+    <p>Practice all 33 JavaScript string programs.</p>
+
+    <label for="program">Select Program:</label>
+    <select id="program" onchange="updateInputs()"></select>
+
+    <div id="inputFields"></div>
+
+    <button onclick="runProgram()">Run Program</button>
+
+    <h3>Output:</h3>
+    <div id="output">Your result will appear here.</div>
+</div>
+
+<script>
+
+// 1. helloName
+function helloName(name) {
+    return "Hello " + name + "!";
+}
+
+// 2. makeAbba
+function makeAbba(a, b) {
+    return a + b + b + a;
+}
+
+// 3. makeTags
+function makeTags(tag, word) {
+    return "<" + tag + ">" + word +
+           "</" + tag + ">";
+}
+
+// 4. makeOutWord
+function makeOutWord(out, word) {
+    return out.slice(0, 2) + word +
+           out.slice(2);
+}
+
+// 5. extraEnd
+function extraEnd(str) {//Samu
+    return str.slice(-2).repeat(3);
+}
+
+// 6. firstTwo
+function firstTwo(str) {
+    return str.slice(0, 2);
+}
+
+// 7. firstHalf
+function firstHalf(str) {
+    return str.slice(0, str.length / 2);
+}
+
+// 8. withoutEnd
+function withoutEnd(str) {
+    return str.slice(1, -1);
+}
+
+// 9. comboString
+function comboString(a, b) {
+    if (a.length < b.length) {
+        return a + b + a;
+    }
+    return b + a + b;
+}
+
+// 10. nonStart
+function nonStart(a, b) {
+    return a.slice(1) + b.slice(1);
+}
+
+// 11. left2
+function left2(str) {
+    return str.slice(2) + str.slice(0, 2);
+}
+
+// 12. right2
+function right2(str) {
+    return str.slice(-2) + str.slice(0, -2);
+}
+
+// 13. theEnd
+function theEnd(str, front) {
+    if (front) {
+        return str.charAt(0);
+    }
+    return str.charAt(str.length - 1);
+}
+
+// 14. withoutEnd2
+function withoutEnd2(str) {
+    return str.slice(1, -1);
+}
+
+// 15. middleTwo
+function middleTwo(str) {
+    let mid = str.length / 2;
+    return str.slice(mid - 1, mid + 1);
+}
+
+// 16. endsLy
+function endsLy(str) {
+    return str.endsWith("ly");
+}
+
+// 17. nTwice
+function nTwice(str, n) {
+    if (n === 0) {
+        return "";
+    }
+    return str.slice(0, n) + str.slice(-n);
+}
+
+// 18. twoChar
+function twoChar(str, index) {
+    if (index < 0 || index + 2 > str.length) {
+        return str.slice(0, 2);
+    }
+    return str.slice(index, index + 2);
+}
+
+// 19. middleThree
+function middleThree(str) {
+    let mid = Math.floor(str.length / 2);
+    return str.slice(mid - 1, mid + 2);
+}
+
+// 20. hasBad
+function hasBad(str) {
+    return str.slice(0, 3) === "bad" ||
+           str.slice(1, 4) === "bad";
+}
+
+// 21. atFirst
+function atFirst(str) {
+    if (str.length === 0) {
+        return "@@";
+    }
+    if (str.length === 1) {
+        return str + "@";
+    }
+    return str.slice(0, 2);
+}
+
+// 22. lastChars
+function lastChars(a, b) {
+    let first = a.length ? a[0] : "@";
+    let last = b.length ? b[b.length - 1] : "@";
+    return first + last;
+}
+
+// 23. conCat
+function conCat(a, b) {
+    if (a.length > 0 && b.length > 0 &&
+        a[a.length - 1] === b[0]) {
+        return a + b.slice(1);
+    }
+    return a + b;
+}
+
+// 24. lastTwo
+function lastTwo(str) {
+    return str.slice(0, -2) +
+           str[str.length - 1] +
+           str[str.length - 2];
+}
+
+// 25. seeColor
+function seeColor(str) {
+    if (str.startsWith("red")) {
+        return "red";
+    }
+    if (str.startsWith("blue")) {
+        return "blue";
+    }
+    return "";
+}
+
+// 26. frontAgain
+function frontAgain(str) {
+    if (str.length < 2) {
+        return false;
+    }
+    return str.slice(0, 2) === str.slice(-2);
+}
+
+// 27. minCat
+function minCat(a, b) {
+    let n = Math.min(a.length, b.length);
+    return a.slice(a.length - n) +
+           b.slice(b.length - n);
+}
+
+// 28. extraFront
+function extraFront(str) {
+    return str.slice(0, 2).repeat(3);
+}
+
+// 29. without2
+function without2(str) {
+    if (str.length >= 2 &&
+        str.slice(0, 2) === str.slice(-2)) {
+        return str.slice(2);
+    }
+    return str;
+}
+
+// 30. deFront
+function deFront(str) {
+    let result = "";
+
+    if (str[0] === "a") {
+        result += "a";
+    }
+
+    if (str[1] === "b") {
+        result += "b";
+    }
+
+    return result + str.slice(2);
+}
+
+// 31. startWord
+function startWord(str, word) {
+    if (str.length < word.length) {
+        return "";
+    }
+
+    if (str.slice(1, word.length) ===
+        word.slice(1)) {
+        return str.slice(0, word.length);
+    }
+    return "";
+}
+
+// 32. withoutX
+function withoutX(str) {
+    if (str.startsWith("x")) {
+        return str.slice(1);
+    }
+    return str;
+}
+
+// 33. withoutX2
+function withoutX2(str) {
+    let result = "";
+
+    if (str.length > 0 && str[0] !== "x") {
+        result += str[0];
+    }
+
+    if (str.length > 1 && str[1] !== "x") {
+        result += str[1];
+    }
+
+    return result + str.slice(2);
+}
+
+
+// Store program names and input parameters
+const programs = {
+    helloName: ["name"],
+    makeAbba: ["a", "b"],
+    makeTags: ["tag", "word"],
+    makeOutWord: ["out", "word"],
+    extraEnd: ["str"],
+    firstTwo: ["str"],
+    firstHalf: ["str"],
+    withoutEnd: ["str"],
+    comboString: ["a", "b"],
+    nonStart: ["a", "b"],
+    left2: ["str"],
+    right2: ["str"],
+    theEnd: ["str", "front"],
+    withoutEnd2: ["str"],
+    middleTwo: ["str"],
+    endsLy: ["str"],
+    nTwice: ["str", "n"],
+    twoChar: ["str", "index"],
+    middleThree: ["str"],
+    hasBad: ["str"],
+    atFirst: ["str"],
+    lastChars: ["a", "b"],
+    conCat: ["a", "b"],
+    lastTwo: ["str"],
+    seeColor: ["str"],
+    frontAgain: ["str"],
+    minCat: ["a", "b"],
+    extraFront: ["str"],
+    without2: ["str"],
+    deFront: ["str"],
+    startWord: ["str", "word"],
+    withoutX: ["str"],
+    withoutX2: ["str"]
+};
+
+// Connect program names to their functions
+const functions = {
+    helloName, makeAbba, makeTags, makeOutWord,
+    extraEnd, firstTwo, firstHalf, withoutEnd,
+    comboString, nonStart, left2, right2,
+    theEnd, withoutEnd2, middleTwo, endsLy,
+    nTwice, twoChar, middleThree, hasBad,
+    atFirst, lastChars, conCat, lastTwo,
+    seeColor, frontAgain, minCat, extraFront,
+    without2, deFront, startWord, withoutX,
+    withoutX2
+};
+
+// Add names to dropdown menu
+const dropdown = document.getElementById("program");
+
+Object.keys(programs).forEach(function(name, index) {
+    let option = document.createElement("option");
+    option.value = name;
+    option.textContent = (index + 1) + ". " + name;
+    dropdown.appendChild(option);
+});
+
+// Create input fields
+function updateInputs() {
+    let selected = dropdown.value;
+    let inputs = programs[selected];
+    let container = document.getElementById("inputFields");
+
+    container.innerHTML = "";
+
+    inputs.forEach(function(parameter) {
+        let label = document.createElement("label");
+        label.textContent = "Enter " + parameter + ":";
+
+        let input;
+
+        if (parameter === "front") {
+            input = document.createElement("select");
+
+            ["true", "false"].forEach(function(value) {
+                let option = document.createElement("option");
+                option.value = value;
+                option.textContent = value;
+                input.appendChild(option);
+            });
+        } else {
+            input = document.createElement("input");
+            input.type =
+                (parameter === "n" || parameter === "index")
+                ? "number" : "text";
+        }
+
+        input.id = parameter;
+        container.appendChild(label);
+        container.appendChild(input);
+    });
+
+    document.getElementById("output").textContent =
+        "Your result will appear here.";
+}
+
+// Run selected program
+function runProgram() {
+    let selected = dropdown.value;
+    let parameters = programs[selected];
+    let values = [];
+
+    for (let parameter of parameters) {
+        let value = document.getElementById(parameter).value;
+
+        if (parameter === "front") {
+            value = value === "true";
+        }
+
+        if (parameter === "n" || parameter === "index") {
+            if (value.trim() === "" ||
+                !Number.isInteger(Number(value))) {
+                document.getElementById("output").textContent =
+                    "Please enter a valid integer.";
+                return;
+            }
+
+            value = Number(value);
+        }
+
+        values.push(value);
+    }
+
+    let result = functions[selected](...values);
+
+    document.getElementById("output").textContent =
+        "Result: " + JSON.stringify(result);
+}
+
+// Create the initial input fields
+updateInputs();
+
+</script>
+</body>
+</html>

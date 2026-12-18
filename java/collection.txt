@@ -1,0 +1,30 @@
+/* Farmework collection with set of interferace like list set maps set of
+ classes arraylist harshset hash map
+ jav .util package
+ search sort store
+ interface 
+ list  arraylist linkedlist oreder collection of data no duplicates
+ set hashset treeset linkedhashset collection of unquie element
+ map  hashmap treemap linkedhashmap store key-value 
+ list oreder collection
+ index index value add inseartion oreder
+ arraylist resizable 
+ linkedlist attach remove add() get() set remove size
+ list vs arraylist
+ array Fixedsize raw no collection Farmework
+
+ List Dynamic flexible collection farework
+
+arraylist *resizable*
+import java.util.ArrayList;// ArrayList class
+ArrayList <String> cars =new ArrayList<String>();// creating arraylist object
+add() method to add elements
+cars.add("Volvo");
+get() method to access elements
+cars.get(0);
+set() method to modify elements
+cars.set(0, "BMW");
+remove() method to remove elements
+cars.remove(0);
+
+ */

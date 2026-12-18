@@ -1,0 +1,10 @@
+courses = [
+    " CIS 41A ",
+    "cis 35a",
+    "MATH 1A",
+    "CIS 41A",
+    "ENG 1A",
+    "cis 35a",
+    "CIS 22C",
+    "MATH 1A"
+]

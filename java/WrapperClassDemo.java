@@ -35,7 +35,7 @@ public class WrapperClassDemo {
         Integer converted1 = Integer.parseInt(str1); // String to int
         Double converted2 = Double.parseDouble(str2); // String to double
         Integer converted3 = Integer.valueOf(str1); // String to Integer 
-        // Double converted3 = Double.valueOf(str1);
+        Double converted4 = Double.valueOf(str2); // String to Double
 
         System.out.println("\n=== STRING CONVERSION ===");
         System.out.println("parseInt(\"123\"): " + converted1);

@@ -1,0 +1,14 @@
+/*Map key-values pair unique data avoid duplication
+eg name-email index
+hashmap fast unordered
+treemap sorted by key
+linkedhashmap ordered by inseartion
+put() Add/update 
+get() return value 
+remove()
+contains key check 
+keykeySet() return keykeySet
+          map                   set   list 
+duplicate key:no values:yes     no     yes
+key:unquie values:yes
+*/

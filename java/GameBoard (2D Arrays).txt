@@ -1,0 +1,32 @@
+
+public int getPointsForRow(int targetRow)
+{
+    int sum = 0;
+
+    // Assume all spaces have the same color
+    boolean sameColor = true;
+
+    // Get the color of the first space in the row
+    String firstColor = board[targetRow][0].getColor();
+
+    // Traverse all columns in the selected row
+    for (int col = 0; col < board[targetRow].length; col++)
+    {
+        // Add points
+        sum += board[targetRow][col].getPoints();
+
+        // Check whether the color is different
+        if (!board[targetRow][col].getColor().equals(firstColor))
+        {
+            sameColor = false;
+        }
+    }
+
+    // Double the points if all colors are the same
+    if (sameColor)
+    {
+        sum = sum * 2;
+    }
+
+    return sum;
+}

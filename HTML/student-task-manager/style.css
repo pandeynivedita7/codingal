@@ -1,0 +1,108 @@
+/* General page */
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f2f2f2;
+    margin: 0;
+    padding: 0;
+}
+
+
+/* Main container */
+
+.container {
+    width: 500px;
+    margin: 50px auto;
+    background-color: rgb(21, 109, 29);
+    padding: 30px;
+    border-radius: 10px;
+}
+
+
+/* Heading */
+
+h1 {
+    text-align: center;
+}
+
+
+/* Welcome message */
+
+#welcome {
+    text-align: center;
+    font-size: 20px;
+}
+
+
+/* Input sections */
+
+.name-section,
+.task-section {
+    display: flex;
+    gap: 10px;
+    margin-bottom: 20px;
+}
+
+
+/* Input */
+
+input {
+    flex: 1;
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+}
+
+
+/* Buttons */
+
+button {
+    padding: 10px 15px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    background-color: #333;
+    color: white;
+}
+
+
+/* Button hover */
+
+button:hover {
+    background-color: #555;
+}
+
+
+/* Task */
+
+li {
+    margin: 10px 0;
+    padding: 10px;
+    background-color: #eee;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+
+/* Completed task */
+
+.completed {
+    text-decoration: line-through;
+    opacity: 0.5;
+}
+
+
+/* Delete button */
+
+.delete {
+    background-color: red;
+}
+
+
+/* Counter */
+
+#counter {
+    font-weight: bold;
+    text-align: center;
+}

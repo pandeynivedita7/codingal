@@ -26,7 +26,7 @@ System.out.println(s.contains("gra"));   // true
 
 
 String s = "narrow";
-System.out.println(s.indexOf("na"));//0
+System.out.println(s.indexOf("rrow"));//2
 
 
 String s = "arena";
